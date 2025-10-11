@@ -1,4 +1,4 @@
-### Fredrik Larida
+### Fredrik Larida (fredrika)
 1. What have you been doing?  
 - Worked with Kristian to make initial design doc and get a Minimum Viable Product  
 - Worked with Kristian to organize user stories in a spreadsheet and assigned risk level, story point estimate, and decided whether a story should be ready by halfway point  
