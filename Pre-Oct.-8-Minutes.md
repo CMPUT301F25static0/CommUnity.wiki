@@ -8,3 +8,11 @@
 - Potentially help with UI if necessary
 3. What is stopping you?
 - Nothing
+
+### Tao Ma
+1.What have you been doing?
+- Worked with Shaz on the UI and made some progress.
+2.What are you going to do?
+- Keep working with the UI that will meet the requirement with the user stories.
+3.What is stopping you?
+- Nothing.
