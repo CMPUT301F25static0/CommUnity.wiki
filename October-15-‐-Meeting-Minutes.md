@@ -17,4 +17,12 @@
 - Flesh out backend with Kristian
 3. What is stopping you?
 - Nothing 
-- 
+i
+### Kristian Perez
+1. What have you been doing?  
+- Worked with Fred and continued designing the back-end of app  
+- Worked with Fred to estimate the number of screens we need based on our proposed back-end
+2. What are you going to do?
+- Keep designing the back end with Fred
+3. What is stopping you?
+- Personal projects
