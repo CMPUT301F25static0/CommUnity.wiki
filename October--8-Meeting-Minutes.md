@@ -35,3 +35,11 @@
 3. What is stopping you?
 - Nothing
 
+### Josiah Daniel
+1. What have you been doing?
+- Nothing
+2. What are you going to do?
+- Work with Ebraheem to brainstorm the crc cards based on the Ui we have so far
+3. What is stopping you?
+- Nothing
+
