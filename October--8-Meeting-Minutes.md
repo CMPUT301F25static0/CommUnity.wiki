@@ -43,3 +43,11 @@
 3. What is stopping you?
 - Nothing
 
+###
+1. What have you been doing?
+- Nothing
+2. What are you going to do?
+- Planning with Josiah on how to design and present the CRC cards for the project in a clear, organized, and professional manner as expected.
+3. What is stopping you?
+- Nothing
+
