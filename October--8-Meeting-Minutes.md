@@ -26,3 +26,12 @@
 - Continue making the design doc and present a proposed app back-end.
 3. What is stopping you?
 - Nothing
+
+### Shaz Ali
+1. What have you been doing?
+- Worked with Tao on drawings and designs to finalize the screens we wanted to have for our app
+2. What are you going to do?
+- draw various designs on my tablet and link them using arrows to have an idea of what we want to create, and keep making certain changes for aesthetic purposes
+3. What is stopping you?
+- Nothing
+
