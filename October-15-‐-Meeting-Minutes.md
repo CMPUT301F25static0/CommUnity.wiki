@@ -27,3 +27,9 @@ i
 3. What is stopping you?
 - Personal projects
 ### Tao Ma
+1. What have you been doing?
+- Work on UI with Shaz.
+2. What are you going to do?
+- Finish UI design.
+3. What is stopping you?
+- Nothing.
