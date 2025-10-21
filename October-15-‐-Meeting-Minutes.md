@@ -33,3 +33,11 @@ i
 - Finish UI design.
 3. What is stopping you?
 - Nothing.
+
+### Josiah Daniel
+1. What have you been doing?
+- Work on CRC cards with Ebraheem.
+2. What are you going to do?
+- Finalize CRC Cards and make sure it matches with UI and Backlog.
+3. What is stopping you?
+- Nothing.
