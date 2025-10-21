@@ -1,3 +1,4 @@
+https://lucid.app/lucidchart/4076020d-d543-482c-98dc-d84cd02a0eca/edit?viewport_loc=-4027%2C-3741%2C2817%2C1103%2CHWEp-vi-RSFO&invitationId=inv_677cc048-14d5-4339-a2ee-f6919431c9d8
 <img width="1166" height="716" alt="UML class - Page 1 (16)" src="https://github.com/user-attachments/assets/b46f9dc2-d7ab-4fde-b535-faef2f8944e7" />
 <img width="1204" height="1016" alt="UML class - Page 1 (17)" src="https://github.com/user-attachments/assets/c73fe301-c005-4e73-84c8-f95c093e19e3" />
 <img width="1204" height="716" alt="UML class - Page 1 (18)" src="https://github.com/user-attachments/assets/95cc8a66-73b0-4cf2-a30e-bdd0b1592544" />
