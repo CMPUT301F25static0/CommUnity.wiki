@@ -1,0 +1,9 @@
+### Kristian Perez
+1. What have you been doing?
+- Worked with Fred to finalize a rough structure of the app's backend for CRC and for developing in part 3.
+- Worked with Josiah and Ebraheem to finish CRC cards.
+2. What are you going to do?
+- Plan out how to take on Project Part 3
+3. What is stopping you?
+- Midterms
+- Personal Projects
