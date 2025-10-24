@@ -7,3 +7,10 @@
 3. What is stopping you?
 - Midterms
 - Personal Projects
+### Tao Ma
+1. What have you been doing?
+- Worked on the user and admin UI
+2. What are you going to do?
+- Start coding project part 3
+3. What is stopping you?
+- Midterms
