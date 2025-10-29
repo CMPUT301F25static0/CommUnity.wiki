@@ -12,4 +12,4 @@
 2. What are you going to do?  
 - Finished admin part of the UI and do most of the user part
 3. What is stopping you?  
-- Midterms and other classes projects
+- Nothing
