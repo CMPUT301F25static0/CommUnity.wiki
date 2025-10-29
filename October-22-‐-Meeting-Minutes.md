@@ -14,3 +14,11 @@
 - Start coding project part 3
 3. What is stopping you?
 - Midterms
+### Shaz Ali
+1. What have you been doing?
+- Worked on the screens and got all the User stories aligned with them
+2. What are you going to do?
+- begin coding the main screens for half of the user stories required 
+3. What is stopping you?
+- midterms
+
