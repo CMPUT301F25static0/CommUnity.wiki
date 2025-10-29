@@ -21,4 +21,12 @@
 - begin coding the main screens for half of the user stories required 
 3. What is stopping you?
 - midterms
+## Fredrik Larida
+1. What have you been doing? 
+- Helping with UI and CRC cards
+2. What are you going to do?
+- Begin coding
+3. What is stopping you?
+- Midterms
+
 
