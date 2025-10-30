@@ -29,7 +29,7 @@
 3. What is stopping you?
 - Midterms
 
-##Ebraheem Abueassa
+### Ebraheem Abueassa
 1. What have you been doing? 
 - Finalized CRC cards and ensured submission adhered to the required formatting standards.
 2. What are you going to do?
