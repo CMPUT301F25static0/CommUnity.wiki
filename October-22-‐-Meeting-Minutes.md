@@ -29,4 +29,13 @@
 3. What is stopping you?
 - Midterms
 
+##Ebraheem Abueassa
+1. What have you been doing? 
+- Finalized CRC cards and ensured submission adhered to the required formatting standards.
+2. What are you going to do?
+- I’m looking into the website I’ll be using for UML diagrams for Project 3. 
+3. What is stopping you?
+- nothing
+
+
 
