@@ -13,3 +13,10 @@
 - Finished admin part of the UI and do most of the user part
 3. What is stopping you?  
 - Nothing
+### Ebraheem Abueassa
+1. What have you been doing?
+- Discussed with Josiah our plan for creating UML diagrams for Project 3, including formatting standards and all necessary components.
+2. What are you going to do?  
+- Will create initial draft examples for the group to review and provide feedback on. 
+3. What is stopping you?  
+- Nothing
