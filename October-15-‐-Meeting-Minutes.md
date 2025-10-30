@@ -42,7 +42,7 @@ i
 3. What is stopping you?
 - Nothing.
 
-###Ebraheem Abueassa
+### Ebraheem Abueassa
 1. What have you been doing?
 - Working on CRC cards with Josiah, making sure they have the correct use and purpose and they are presentable for project 2 submisson. 
 2. What are you going to do?
