@@ -37,5 +37,12 @@
 3. What is stopping you?
 - nothing
 
+### Josiah Daniel
+1. What have you been doing? 
+- Made sure CRC cards were done according to the project details with Ebraheem.
+2. What are you going to do?
+- Consider which stories I would want to work on as well as figure out how the UML will look. 
+3. What is stopping you?
+- nothing
 
 
