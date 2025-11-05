@@ -38,4 +38,4 @@
 2. What are you going to do?  
 - Keep working on back-end
 3. What is stopping you?  
-- Midterms
+- Nothing
