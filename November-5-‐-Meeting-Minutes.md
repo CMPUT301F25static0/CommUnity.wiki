@@ -19,4 +19,4 @@
 - Collaborate with Josiah and Ebraheem so they can create the UML diagrams
 
 3. What is stopping you?  
-- Midterms
+- Nothing
