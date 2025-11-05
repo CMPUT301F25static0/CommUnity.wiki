@@ -31,3 +31,11 @@
 - Needing to add User Stories 02.02.01, 02.04.01/02, 02.05.02/03, 02.06.01/02/03/04, 02.06.05, and 02.07.01/02/03 into UI
 3. What is stopping you?  
 - Nothing
+
+### Kristian Perez
+1. What have you been doing?
+- Working on back-end
+2. What are you going to do?  
+- Keep working on back-end
+3. What is stopping you?  
+- Midterms
