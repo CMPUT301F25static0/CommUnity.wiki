@@ -20,3 +20,18 @@
 
 3. What is stopping you?  
 - Nothing
+
+### Fredrik Larida (fredrika)
+1. What have you been doing?  
+Started the following:  
+- Device identification (US 01.07.01)
+- Event Creation (US 02.01.01)
+- Notification stuff (US 02.05.01, US 02.07.01, US 02.07.02, US 02.07.03)
+- LotteryService
+- Event Lists (US 02.06.01, US 02.06.02, US 02.06.03, US 02.06.04)
+2. What are you going to do?  
+- Finish the backend of the user stories mentioned above
+- Start and finish some other user stories (Don't know which ones yet)
+- Wire the backend and UI together
+3. What is stopping you?
+- Nothing
