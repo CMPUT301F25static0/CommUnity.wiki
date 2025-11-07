@@ -35,3 +35,11 @@ Started the following:
 - Wire the backend and UI together
 3. What is stopping you?
 - Nothing
+
+### Tao Ma
+1. What have you been doing?  
+- Finish admin screen and some host screen and some fragment
+2. What are you going to do?  
+- Finish the UI
+3. What is stopping you?
+- Nothing
