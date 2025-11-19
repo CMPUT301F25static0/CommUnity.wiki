@@ -46,12 +46,12 @@ Started the following:
 
 ### Josiah Daniel
 1. What have you been doing?
+* Worked on implementing all the classes to the UML
+* Connected the classes to each other in the UML
+* Worked with Ebraheem to finalize the UML diagram
 
--Worked on implementing all the classes to the UML
--Connected the classes to each other in the UML
--Worked with Ebraheem to finalize the UML diagram
 2. What are you going to do?
+* I am going to finalize the UML diagram and start on implementing the javadocs
 
--I am going to finalize the UML diagram and start on implementing the java docs
 3. What is stopping you?
-- Waiting for screen implementations
+ * Waiting for screen implementations
