@@ -21,3 +21,17 @@
 
 3. What is stopping you?  
 - Nothing
+
+### Fredrik Larida (fredrika)
+1. What have you been doing?  
+Started the following:  
+- Event Lists (US 02.06.01, US 02.06.02, US 02.06.03, US 02.06.04)
+2. What are you going to do?  
+- Finish the remaining organizer user stories
+- Will focus on finishing the following:
+  - Event Lists (US 02.06.01, US 02.06.02, US 02.06.03, US 02.06.04)
+  - Poster upload (US 02.04.01 and US 02.04.02)
+  - Lottery related user stories (I forgot which one those are)
+  - Notification related user stories
+3. What is stopping you?
+- Entrant side updates. Can't really test if the notifications and image stuff is able to be done because haven't seen entrant side updated on main
