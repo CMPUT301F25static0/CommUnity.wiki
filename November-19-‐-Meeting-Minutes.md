@@ -35,3 +35,12 @@ Started the following:
   - Notification related user stories
 3. What is stopping you?
 - Entrant side updates. Can't really test if the notifications and image stuff is able to be done because haven't seen entrant side updated on main
+### Tao Ma
+1. What have you been doing?
+- Worked on user side wiring. History, notification and filter. 
+
+2. What are you going to do?  
+- Finish the most of the user side
+
+3. What is stopping you?  
+- Nothing
