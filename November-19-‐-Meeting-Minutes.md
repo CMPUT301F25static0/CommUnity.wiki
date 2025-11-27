@@ -44,3 +44,13 @@ Started the following:
 
 3. What is stopping you?  
 - Nothing
+
+### Shaz Ali
+1. What have you been doing?
+- Completed the Entire Admin Front-end and the fragments part 
+
+2. What are you going to do?  
+- Start looking for themes to apply for our app
+
+3. What is stopping you?  
+- Nothing
