@@ -55,3 +55,12 @@ Started the following:
 
 3. What is stopping you?
  * Waiting for screen implementations
+
+
+### Shaz Ali
+1. What have you been doing?  
+- Work on Admin Fragments and its associated adapter
+2. What are you going to do?  
+- Connect/link the UI with the fragments
+3. What is stopping you?
+- Nothing
