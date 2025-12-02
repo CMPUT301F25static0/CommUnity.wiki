@@ -64,3 +64,14 @@ Started the following:
 - Connect/link the UI with the fragments
 3. What is stopping you?
 - Nothing
+
+
+### Ebraheem Abueassa
+1. What have you been doing?
+*I worked on implementing all of the classes in the UML and connecting them to each other to ensure proper relationships. I also collaborated with Josiah to finalize the UML diagram.
+
+2. What are you going to do?
+* Worked on Javadocs and UI tests
+
+3. What is stopping you?
+ * Waiting for the rest of the screen implementations
