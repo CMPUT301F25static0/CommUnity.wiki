@@ -54,3 +54,15 @@ Started the following:
 
 3. What is stopping you?  
 - Nothing
+
+
+### Ebraheem Abueassa
+1. What have you been doing?
+* I have completed the UML diagram with Josiah
+
+2. What are you going to do?  
+- Update the UML diagram and make some edits
+- Work on creating unittests for the classes
+
+3. What is stopping you?  
+- Nothing
