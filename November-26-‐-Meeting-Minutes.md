@@ -17,3 +17,10 @@ Started the espresso tests for all user stories, uml diagram started, javadoc co
 
 3. What is stopping you?
 - Waiting for screens and functions to fully be implemented
+### Tao Ma
+1. What have you been doing?  
+- Notification and user History functionality
+2. What are you going to do?  
+- Finish entrant side user story
+3. What is stopping you?
+- None
