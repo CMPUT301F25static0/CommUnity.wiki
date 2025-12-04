@@ -24,3 +24,11 @@ Started the espresso tests for all user stories, uml diagram started, javadoc co
 - Finish entrant side user story
 3. What is stopping you?
 - None
+
+### Shaz Ali
+1. What have you been doing?  
+- Admin touch-up, creating an easy-to-use theme setup for testing out colours of our app
+2. What are you going to do?  
+- Communicate with others in terms of the theme and the general UI
+3. What is stopping you?
+- Nothing
